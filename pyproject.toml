@@ -1,0 +1,11 @@
+[project]
+name = "algorithms-explained-python"
+version = "0.1.0"
+description = "Classic algorithms in clean, explained, tested Python (standard library only)."
+requires-python = ">=3.10"
+license = "MIT"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

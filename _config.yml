@@ -1,0 +1,6 @@
+title: "Python Algorithms Explained: Sorting, Searching, Graphs, Dynamic Programming and Data Structures"
+description: "Python Algorithms Explained: 56 classic algorithms and data structures in clean, tested Python. Sorting, binary search, BFS, DFS, Dijkstra, A*, dynamic programming, KMP, segment trees and more, each with a plain-English explanation and Big-O complexity. Standard library only."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
